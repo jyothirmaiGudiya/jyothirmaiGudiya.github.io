@@ -31,6 +31,7 @@ nav a:first-child{font:700 19px "Familjen Grotesk",sans-serif;padding-left:0;mar
 .row{display:flex;flex-wrap:wrap;gap:12px}
 .btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:10px;border:2px solid #fdeef3;background:none;color:#fdeef3;font:600 16px Figtree,sans-serif;text-decoration:none;cursor:pointer}
 .btn.main{background:#fdeef3;color:#43173f}.btn:hover{background:#f7b9c9;border-color:#f7b9c9;color:#43173f}
+.about{display:grid;grid-template-columns:1.5fr 1fr;gap:clamp(28px,5vw,72px)}.about h2{margin-bottom:18px}.about p{font-size:19px}.about dl{margin:0;display:grid;gap:14px;align-content:start}.about dt{font-weight:700}.about dd{margin:0;color:var(--soft)}
 .head{display:grid;gap:12px;margin-bottom:clamp(28px,4vw,48px)}.head p{color:var(--soft)}
 .feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
 .feat>div{display:grid;gap:20px}
@@ -53,7 +54,7 @@ nav a:first-child{font:700 19px "Familjen Grotesk",sans-serif;padding-left:0;mar
 #say{min-height:3.2em;font-weight:600}
 #acc{border-color:var(--ink);color:var(--ink);justify-self:start}#acc:disabled{opacity:.45;cursor:default;background:none;color:var(--ink);border-color:var(--ink)}
 .three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
-.three article{display:grid;gap:12px;align-content:start}.three svg{width:100%;height:auto;border-radius:14px}
+.two{grid-template-columns:repeat(2,1fr)}.three article{display:grid;gap:12px;align-content:start}.three svg{width:100%;height:auto;border-radius:14px}
 .xp{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,88px)}
 .xp h3{margin-bottom:14px}.xp li{border-top:1px solid #ffffff38;padding:16px 0}.xp li b{display:block;font-size:18px}.xp span{color:#f3c9d7}
 .sk{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,40px)}.sk li{font-size:19px;font-weight:500;padding:5px 0}.sk h3{color:var(--red);margin-bottom:8px}
@@ -66,8 +67,8 @@ dialog{border:0;border-radius:14px;padding:14px;background:#fff;color:#2a1028;wi
 dialog img{margin:auto;max-height:76vh}dialog div{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}dialog button{min-height:44px;padding:8px 18px;border:0;border-radius:8px;background:#43173f;color:#fff;font:600 16px Figtree,sans-serif;cursor:pointer}
 .end{display:grid;gap:24px}.end .mail{font:700 clamp(21px,4vw,42px)/1.15 "Familjen Grotesk",sans-serif;overflow-wrap:anywhere}
 footer{background:var(--plum);color:#f3c9d7;padding:0 max(5vw,20px,calc((100vw - 1160px)/2)) 32px;font-size:15px}
-@media(max-width:860px){.three,.sk,.win,.cert{grid-template-columns:repeat(2,1fr)}.feat,.xp{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.hero,.three,.win{grid-template-columns:minmax(0,1fr)}.hero>div{padding-bottom:0}.pic{width:min(320px,86%);justify-self:center}.cert{gap:16px}nav a:first-child{margin-right:8px}}
+@media(max-width:860px){.three,.sk,.win,.cert{grid-template-columns:repeat(2,1fr)}.feat,.xp,.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero,.three,.two,.win,.about{grid-template-columns:minmax(0,1fr)}.hero>div{padding-bottom:0}.pic{width:min(320px,86%);justify-self:center}.cert{gap:16px}nav a:first-child{margin-right:8px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -79,10 +80,15 @@ footer{background:var(--plum);color:#f3c9d7;padding:0 max(5vw,20px,calc((100vw -
   <h1>Jyothirmai Gudiya</h1>
   <p>Computer science student building web and mobile apps that help people.</p>
   <p style="font-size:17px;max-width:46ch">Third-year B.Tech at MVGR College of Engineering, Vizianagaram. Open to internships and entry-level software roles.</p>
-  <div class="row"><a class="btn main" href="#work">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+  <div class="row"><a class="btn main" href="#work">See my projects</a><a class="btn" href="Jyothirmai_Gudiya_Resume.pdf" target="_blank" rel="noopener">View resume</a></div>
  </div>
  <figure class="pic"><img src="img/photo.jpg" width="530" height="577" alt="Portrait of Jyothirmai Gudiya"></figure>
 </header>
+
+<section id="about" class="band blush about">
+ <div><h2>About me</h2><p>Enthusiastic and results-driven Computer Science undergraduate with hands-on experience in full-stack web and mobile development, and foundational knowledge of AI and machine learning. Seeking an internship or entry-level software engineering position to build scalable applications, work on live projects and deliver impact in a collaborative technical environment.</p></div>
+ <dl><div><dt>Strengths</dt><dd>Problem-solving, team collaboration, self-motivated</dd></div><div><dt>I speak</dt><dd>English and Telugu</dd></div><div><dt>Activities</dt><dd>Essay writing, debate, singing</dd></div></dl>
+</section>
 
 <section id="work" class="band">
  <div class="feat">
@@ -110,7 +116,7 @@ footer{background:var(--plum);color:#f3c9d7;padding:0 max(5vw,20px,calc((100vw -
 
 <section class="band blush">
  <div class="head"><h2>More projects</h2></div>
- <div class="three">
+ <div class="three two">
   <article>
    <svg viewBox="0 0 360 220" role="img" aria-label="Illustration of a worker and a customer linked by a booking"><rect width="360" height="220" fill="#43173f"/><circle cx="92" cy="92" r="30" fill="#f7b9c9"/><path d="M38 220c0-62 24-86 54-86s54 24 54 86z" fill="#d90429"/><path d="M61 86a31 31 0 0 1 62 0z" fill="#ffd166"/><rect x="54" y="83" width="76" height="8" rx="4" fill="#ffd166"/><circle cx="268" cy="92" r="30" fill="#e9a58f"/><path d="M214 220c0-62 24-86 54-86s54 24 54 86z" fill="#fbe1e8"/><path d="M237 92c0-46 62-46 62 0-12-16-46-20-62 0z" fill="#1c0b1b"/><rect x="143" y="52" width="74" height="46" rx="12" fill="#fff"/><path d="M164 75l11 11 21-22" fill="none" stroke="#15803d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
    <h3>Swasakti (ServoApp)</h3><p>A mobile app where skilled people offer their services and earn, and customers find and book the help they need.</p><p class="tech">React Native, FastAPI</p>
@@ -118,10 +124,6 @@ footer{background:var(--plum);color:#f3c9d7;padding:0 max(5vw,20px,calc((100vw -
   <article>
    <svg viewBox="0 0 360 220" role="img" aria-label="Illustration of buildings in the path of a landslide"><rect width="360" height="220" fill="#bfe0ee"/><path d="M0 120 90 40l80 66 70-50 120 84v80H0z" fill="#4f8a5b"/><path d="M90 40c26 40 20 66 60 96s60 40 86 84H86c6-60-20-110 4-180z" fill="#a9643a"/><path d="M90 40c10 50 0 90 30 130 14 20 20 34 22 50H86c6-60-20-110 4-180z" fill="#8a4c2a"/><g fill="#fff"><path d="M30 166h34v30H30z"/><path d="M290 160h36v32h-36z"/><path d="M252 182h26v24h-26z"/></g><g fill="#d90429"><path d="M120 150h32v30h-32z"/><path d="M168 176h30v28h-30z"/><path d="M116 150l20-16 20 16zM164 176l19-15 19 15z"/></g><g fill="#43173f"><path d="M26 166l21-16 21 16zM286 160l22-17 22 17zM249 182l16-13 16 13z"/></g></svg>
    <h3>Kerala Floods: landslide mapping</h3><p>Combined building footprints with landslide data from Wayanad to identify, measure and map the affected buildings.</p><p class="tech">QGIS, Google satellite maps</p>
-  </article>
-  <article>
-   <svg viewBox="0 0 360 220" role="img" aria-label="Illustration of the greeting hello in several languages"><rect width="360" height="220" fill="#d90429"/><path d="M28 34h178a14 14 0 0 1 14 14v58a14 14 0 0 1-14 14H76l-26 24v-24H28a14 14 0 0 1-14-14V48a14 14 0 0 1 14-14z" fill="#fff"/><text x="117" y="90" text-anchor="middle" font-size="38" font-weight="700" fill="#43173f" font-family="Figtree,sans-serif">Hello</text><path d="M154 112h178a14 14 0 0 1 14 14v50a14 14 0 0 1-14 14h-20v20l-24-20H154a14 14 0 0 1-14-14v-50a14 14 0 0 1 14-14z" fill="#43173f"/><text x="243" y="162" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" font-family="Nirmala UI,Noto Sans Telugu,sans-serif">నమస్తే</text></svg>
-   <h3>Language Translator</h3><p>A desktop app that translates typed text between languages chosen from simple menus. Capstone for the Microsoft Elevate internship.</p><p class="tech">Python, Tkinter, googletrans</p>
   </article>
  </div>
 </section>
@@ -132,7 +134,7 @@ footer{background:var(--plum);color:#f3c9d7;padding:0 max(5vw,20px,calc((100vw -
    <li><b>Full-Stack Development</b>Infosys Springboard Virtual Internship 7.0<br><span>June to August 2026</span></li>
    <li><b>Artificial Intelligence and Machine Learning</b>AICTE and Edunet Foundation, with IBM SkillsBuild<br><span>January to February 2026</span></li>
    <li><b>Microsoft Azure</b>Microsoft Elevate and AICTE<br><span>January to February 2026</span></li>
-   <li><b>GIS</b>TWECH MAP Pvt. Ltd., Srikakulam. Mapped data for the Jabalpur Smart City and Vijayawada projects.<br><span>June to July 2024</span></li></ul></div>
+   <li><b>GIS</b>TWECH MAP Pvt. Ltd., Srikakulam. Mapped data for the Jabalpur Smart City, Vijayawada 2D Buildings and 2D Land Use projects in QGIS.<br><span>June to July 2024</span></li></ul></div>
   <div><h2 style="margin-bottom:28px">Education</h2><ul>
    <li><b>B.Tech, Computer Science and Engineering</b>MVGR College of Engineering, Vizianagaram<br><span>Third year, in progress</span></li>
    <li><b>Diploma, Computer Engineering</b>Government Polytechnic College, Srikakulam<br><span>2022 to 2025, 93.72%</span></li>
@@ -169,7 +171,7 @@ footer{background:var(--plum);color:#f3c9d7;padding:0 max(5vw,20px,calc((100vw -
  <h2>Let's work together</h2>
  <p>I'm looking for a software internship or entry-level role. Email is the best way to reach me.</p>
  <a class="mail" href="mailto:gudiyajyothirmai@gmail.com">gudiyajyothirmai@gmail.com</a>
- <div class="row"><button class="btn main" id="cp">Copy email</button><a class="btn" href="https://www.linkedin.com/in/gudiya-jyothirmai" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/jyothirmaiGudiya" target="_blank" rel="noopener">GitHub</a></div>
+ <div class="row"><button class="btn main" id="cp">Copy email</button><a class="btn" href="Jyothirmai_Gudiya_Resume.pdf" target="_blank" rel="noopener">Resume</a><a class="btn" href="https://www.linkedin.com/in/gudiya-jyothirmai" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/jyothirmaiGudiya" target="_blank" rel="noopener">GitHub</a></div>
 </section>
 </main>
 <footer>Jyothirmai Gudiya, 2026</footer>
