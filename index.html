@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jyothirmai Gudiya</title>
+<meta name="claude:search" content="Personal portfolio website of Jyothirmai Gudiya, a computer science student and full-stack developer. Visitors read about projects, internships, skills, awards and certificates, and try a working demo of an emergency SOS app screen in several languages. Plum, blush and red design with a portrait photo.">
+<meta name="description" content="Jyothirmai Gudiya, computer science student building full-stack web and mobile apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@600;700&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#1c0b1b);--ink:light-dark(#2a1028,#f8eaf0);--soft:light-dark(#6a4d66,#cbb0c4);--plum:light-dark(#43173f,#2f0f2c);--blush:light-dark(#fbe1e8,#3a1836);--line:light-dark(#ead3dc,#54304f);--red:light-dark(#d90429,#ff5a72)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:58px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Familjen Grotesk",Figtree,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(40px,6vw,64px);letter-spacing:-.02em}h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.01em}h3{font-size:22px}
+p{margin:0;max-width:62ch}ul{margin:0;padding:0;list-style:none}img{max-width:100%;display:block}
+a{color:inherit;text-underline-offset:4px}:focus-visible{outline:3px solid #ff8fa3;outline-offset:3px}
+.band{padding:clamp(52px,7vw,96px) max(5vw,20px,calc((100vw - 1160px)/2))}
+.plum{background:var(--plum);color:#fdeef3}.blush{background:var(--blush)}
+nav{position:sticky;top:0;z-index:5;background:var(--plum);color:#fdeef3;display:flex;align-items:center;gap:6px;padding:6px max(5vw,20px,calc((100vw - 1160px)/2));overflow-x:auto;scrollbar-width:none}
+nav a{flex:none;padding:10px 12px;text-decoration:none;font-weight:500;font-size:16px;border-radius:8px}nav a:hover{background:#ffffff1f}
+nav a:first-child{font:700 19px "Familjen Grotesk",sans-serif;padding-left:0;margin-right:auto}
+.hero{padding-block:0;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,72px);align-items:end;position:relative;overflow:hidden}
+.hero>div{padding-block:clamp(48px,8vw,110px);align-self:center;display:grid;gap:22px}
+.hero p{font-size:clamp(18px,2vw,21px);color:#f3d3de;max-width:36ch}
+.pic{margin:clamp(28px,4vw,56px) 0 0;background:#f7b9c9;border-radius:260px 260px 0 0;overflow:hidden;align-self:end}
+.pic img{width:100%;aspect-ratio:9/11;object-fit:cover;object-position:50% 20%}
+.row{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:10px 20px;border-radius:10px;border:2px solid #fdeef3;background:none;color:#fdeef3;font:600 16px Figtree,sans-serif;text-decoration:none;cursor:pointer}
+.btn.main{background:#fdeef3;color:#43173f}.btn:hover{background:#f7b9c9;border-color:#f7b9c9;color:#43173f}
+.head{display:grid;gap:12px;margin-bottom:clamp(28px,4vw,48px)}.head p{color:var(--soft)}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:center}
+.feat>div{display:grid;gap:20px}
+.pts li{padding:12px 0;border-top:1px solid var(--line)}.pts b{display:block}
+.tech{color:var(--soft);font-size:16px}
+.stage{justify-items:center}
+.phone{width:min(330px,100%);background:#1b1320;border-radius:44px;padding:11px;box-shadow:0 24px 50px -18px #43173f99}
+.scr{background:#f8fafc;color:#0f172a;border-radius:34px;padding:20px 16px 18px;min-height:520px;display:grid;align-content:space-between;gap:12px;text-align:center}
+.scr small{justify-self:start;background:#e0f2fe;color:#0369a1;border:1px solid #7dd3fc;border-radius:20px;padding:4px 10px;font-weight:700;font-size:13px;text-align:left;line-height:1.3}
+.scr h3{font-size:25px;line-height:1.25;margin-bottom:8px}.scr p{font-size:14px;color:#475569;line-height:1.45}
+#sos{width:170px;height:170px;border-radius:50%;border:0;background:#d90429;color:#fff;font-weight:700;font-family:inherit;justify-self:center;cursor:pointer;box-shadow:0 8px 22px #d9042966;line-height:1.2;padding:12px}
+#sos:hover{background:#b80323}#sos.on{box-shadow:0 0 0 12px #d9042933,0 0 0 26px #d904291a}
+.loc{background:#fff;border:1px solid #e2e8f0;border-radius:12px;padding:12px;text-align:left}.loc b{color:#15803d;font-size:14px}.loc p{font-size:13px}
+.lang{display:flex;flex-wrap:wrap;gap:8px;justify-content:center}
+.lang button{min-height:44px;padding:6px 14px;border-radius:22px;border:1.5px solid var(--ink);background:none;color:inherit;font:500 15px Figtree,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.esc{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.esc li{border-top:5px solid var(--line);padding-top:10px;font-size:15px;line-height:1.35}.esc b{display:block;font-size:16px}
+.esc li.on{border-color:var(--red)}.esc li.done{border-color:#15803d}
+#say{min-height:3.2em;font-weight:600}
+#acc{border-color:var(--ink);color:var(--ink);justify-self:start}#acc:disabled{opacity:.45;cursor:default;background:none;color:var(--ink);border-color:var(--ink)}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}
+.three article{display:grid;gap:12px;align-content:start}.three svg{width:100%;height:auto;border-radius:14px}
+.xp{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,88px)}
+.xp h3{margin-bottom:14px}.xp li{border-top:1px solid #ffffff38;padding:16px 0}.xp li b{display:block;font-size:18px}.xp span{color:#f3c9d7}
+.sk{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(20px,3vw,40px)}.sk li{font-size:19px;font-weight:500;padding:5px 0}.sk h3{color:var(--red);margin-bottom:8px}
+.win{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px)}.win article{display:grid;gap:8px;align-content:start}.win strong{font:700 clamp(30px,4vw,40px)/1 "Familjen Grotesk",sans-serif;color:var(--red)}
+.cert{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cert button{display:grid;gap:10px;align-content:start;padding:0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:zoom-in}
+.cert img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px}.cert button:hover img{border-color:var(--red)}
+.cert b{display:block;line-height:1.3}.cert span span{color:var(--soft);font-size:16px}
+dialog{border:0;border-radius:14px;padding:14px;background:#fff;color:#2a1028;width:min(980px,94vw);max-height:94vh}dialog::backdrop{background:#1c0b1bd9}
+dialog img{margin:auto;max-height:76vh}dialog div{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}dialog button{min-height:44px;padding:8px 18px;border:0;border-radius:8px;background:#43173f;color:#fff;font:600 16px Figtree,sans-serif;cursor:pointer}
+.end{display:grid;gap:24px}.end .mail{font:700 clamp(21px,4vw,42px)/1.15 "Familjen Grotesk",sans-serif;overflow-wrap:anywhere}
+footer{background:var(--plum);color:#f3c9d7;padding:0 max(5vw,20px,calc((100vw - 1160px)/2)) 32px;font-size:15px}
+@media(max-width:860px){.three,.sk,.win,.cert{grid-template-columns:repeat(2,1fr)}.feat,.xp{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.hero,.three,.win{grid-template-columns:minmax(0,1fr)}.hero>div{padding-bottom:0}.pic{width:min(320px,86%);justify-self:center}.cert{gap:16px}nav a:first-child{margin-right:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><a href="#top">Jyothirmai</a><a href="#work">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav>
+<main>
+<header id="top" class="band plum hero">
+ <div>
+  <h1>Jyothirmai Gudiya</h1>
+  <p>Computer science student building web and mobile apps that help people.</p>
+  <p style="font-size:17px;max-width:46ch">Third-year B.Tech at MVGR College of Engineering, Vizianagaram. Open to internships and entry-level software roles.</p>
+  <div class="row"><a class="btn main" href="#work">See my projects</a><a class="btn" href="#contact">Contact me</a></div>
+ </div>
+ <figure class="pic"><img src="img/photo.jpg" width="530" height="577" alt="Portrait of Jyothirmai Gudiya"></figure>
+</header>
+
+<section id="work" class="band">
+ <div class="feat">
+  <div>
+   <h2>Community Emergency Response Platform</h2>
+   <p>When a resident presses SOS, someone has to answer. This web and mobile platform keeps passing the alert on until a person responds.</p>
+   <ul class="pts">
+    <li><b>Mobile app</b>Multilingual screens for raising an SOS and for responders to accept it.</li>
+    <li><b>Backend</b>REST APIs with JWT login, role-based access and automatic escalation.</li>
+    <li><b>Admin website</b>A live dashboard to track incidents, update their status and view reports.</li>
+   </ul>
+   <p class="tech">React Native, React, FastAPI, PostgreSQL, WebSocket. Team project, Infosys Springboard Internship 7.0, 2026.</p>
+   <h3>What happens after SOS</h3>
+   <ol class="esc" id="esc" style="list-style:none;margin:0;padding:0"><li><b>Guardian</b>Alerted at once</li><li><b>Volunteers</b>After 50 seconds</li><li><b>Security</b>After 100 seconds</li></ol>
+   <p id="say" role="status">Press the SOS button on the phone to try it.</p>
+   <button class="btn" id="acc" disabled>Respond to the alert</button>
+  </div>
+  <div class="stage">
+   <div class="phone"><div class="scr" id="scr"><small data-t="network_title"></small><div><h3 data-t="sos_title"></h3><p data-t="sos_subtitle"></p></div><button id="sos"></button><div class="loc"><b data-t="location_autodetect"></b><p data-t="location_desc"></p></div></div></div>
+   <div class="lang" id="lang" role="group" aria-label="App language"></div>
+   <p class="tech" style="text-align:center">Demo recreated from the app's own text and rules, sped up. No real alert is sent.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band blush">
+ <div class="head"><h2>More projects</h2></div>
+ <div class="three">
+  <article>
+   <svg viewBox="0 0 360 220" role="img" aria-label="Illustration of a worker and a customer linked by a booking"><rect width="360" height="220" fill="#43173f"/><circle cx="92" cy="92" r="30" fill="#f7b9c9"/><path d="M38 220c0-62 24-86 54-86s54 24 54 86z" fill="#d90429"/><path d="M61 86a31 31 0 0 1 62 0z" fill="#ffd166"/><rect x="54" y="83" width="76" height="8" rx="4" fill="#ffd166"/><circle cx="268" cy="92" r="30" fill="#e9a58f"/><path d="M214 220c0-62 24-86 54-86s54 24 54 86z" fill="#fbe1e8"/><path d="M237 92c0-46 62-46 62 0-12-16-46-20-62 0z" fill="#1c0b1b"/><rect x="143" y="52" width="74" height="46" rx="12" fill="#fff"/><path d="M164 75l11 11 21-22" fill="none" stroke="#15803d" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <h3>Swasakti (ServoApp)</h3><p>A mobile app where skilled people offer their services and earn, and customers find and book the help they need.</p><p class="tech">React Native, FastAPI</p>
+  </article>
+  <article>
+   <svg viewBox="0 0 360 220" role="img" aria-label="Illustration of buildings in the path of a landslide"><rect width="360" height="220" fill="#bfe0ee"/><path d="M0 120 90 40l80 66 70-50 120 84v80H0z" fill="#4f8a5b"/><path d="M90 40c26 40 20 66 60 96s60 40 86 84H86c6-60-20-110 4-180z" fill="#a9643a"/><path d="M90 40c10 50 0 90 30 130 14 20 20 34 22 50H86c6-60-20-110 4-180z" fill="#8a4c2a"/><g fill="#fff"><path d="M30 166h34v30H30z"/><path d="M290 160h36v32h-36z"/><path d="M252 182h26v24h-26z"/></g><g fill="#d90429"><path d="M120 150h32v30h-32z"/><path d="M168 176h30v28h-30z"/><path d="M116 150l20-16 20 16zM164 176l19-15 19 15z"/></g><g fill="#43173f"><path d="M26 166l21-16 21 16zM286 160l22-17 22 17zM249 182l16-13 16 13z"/></g></svg>
+   <h3>Kerala Floods: landslide mapping</h3><p>Combined building footprints with landslide data from Wayanad to identify, measure and map the affected buildings.</p><p class="tech">QGIS, Google satellite maps</p>
+  </article>
+  <article>
+   <svg viewBox="0 0 360 220" role="img" aria-label="Illustration of the greeting hello in several languages"><rect width="360" height="220" fill="#d90429"/><path d="M28 34h178a14 14 0 0 1 14 14v58a14 14 0 0 1-14 14H76l-26 24v-24H28a14 14 0 0 1-14-14V48a14 14 0 0 1 14-14z" fill="#fff"/><text x="117" y="90" text-anchor="middle" font-size="38" font-weight="700" fill="#43173f" font-family="Figtree,sans-serif">Hello</text><path d="M154 112h178a14 14 0 0 1 14 14v50a14 14 0 0 1-14 14h-20v20l-24-20H154a14 14 0 0 1-14-14v-50a14 14 0 0 1 14-14z" fill="#43173f"/><text x="243" y="162" text-anchor="middle" font-size="30" font-weight="700" fill="#fff" font-family="Nirmala UI,Noto Sans Telugu,sans-serif">నమస్తే</text></svg>
+   <h3>Language Translator</h3><p>A desktop app that translates typed text between languages chosen from simple menus. Capstone for the Microsoft Elevate internship.</p><p class="tech">Python, Tkinter, googletrans</p>
+  </article>
+ </div>
+</section>
+
+<section id="experience" class="band plum">
+ <div class="xp">
+  <div><h2 style="margin-bottom:28px">Internships</h2><ul>
+   <li><b>Full-Stack Development</b>Infosys Springboard Virtual Internship 7.0<br><span>June to August 2026</span></li>
+   <li><b>Artificial Intelligence and Machine Learning</b>AICTE and Edunet Foundation, with IBM SkillsBuild<br><span>January to February 2026</span></li>
+   <li><b>Microsoft Azure</b>Microsoft Elevate and AICTE<br><span>January to February 2026</span></li>
+   <li><b>GIS</b>TWECH MAP Pvt. Ltd., Srikakulam. Mapped data for the Jabalpur Smart City and Vijayawada projects.<br><span>June to July 2024</span></li></ul></div>
+  <div><h2 style="margin-bottom:28px">Education</h2><ul>
+   <li><b>B.Tech, Computer Science and Engineering</b>MVGR College of Engineering, Vizianagaram<br><span>Third year, in progress</span></li>
+   <li><b>Diploma, Computer Engineering</b>Government Polytechnic College, Srikakulam<br><span>2022 to 2025, 93.72%</span></li>
+   <li><b>Secondary School Certificate</b>RCM Loyola EM High School, Srikakulam<br><span>2021 to 2022, 89%</span></li></ul></div>
+ </div>
+</section>
+
+<section id="skills" class="band">
+ <div class="head"><h2>Skills</h2></div>
+ <div class="sk">
+  <div><h3>Languages</h3><ul><li>Python</li><li>Java</li><li>JavaScript</li><li>C and C++</li></ul></div>
+  <div><h3>Web and mobile</h3><ul><li>React</li><li>React Native</li><li>FastAPI</li><li>HTML and CSS</li></ul></div>
+  <div><h3>Databases</h3><ul><li>PostgreSQL</li><li>MySQL</li><li>Oracle</li></ul></div>
+  <div><h3>Tools</h3><ul><li>Git and GitHub</li><li>Microsoft Azure</li><li>VS Code</li><li>QGIS</li></ul></div>
+ </div>
+</section>
+
+<section class="band blush">
+ <div class="head"><h2>Awards and events</h2></div>
+ <div class="win">
+  <article><strong>Runner-up</strong><h3>Code War, Technovision-2K25</h3><p>Coding competition by Aditya Institute of Technology and Management with CSI Hyderabad Chapter.</p></article>
+  <article><strong>3rd prize</strong><h3>Voice Challenge, 2026</h3><p>Speaking competition by the Women Empowerment Cell, MVGR, for International Girl Child Day.</p><p><a href="https://www.linkedin.com/posts/gudiya-jyothirmai_voicechallenge-internationalgirlchildday-ugcPost-7520718362604093442-gijg" target="_blank" rel="noopener">Read the post</a></p></article>
+  <article><strong>Took part</strong><h3>Tech Debates and GenZPulse, 2026</h3><p>Debates at AADHRITA, MVGR's national-level fest, and a 26-hour HackerRank hackathon.</p><p><a href="https://www.linkedin.com/posts/gudiya-jyothirmai_aadhrita2026-techdebates-mvgr-share-7460237466269274113-zNTp" target="_blank" rel="noopener">Read about the debates</a></p></article>
+ </div>
+</section>
+
+<section id="certificates" class="band">
+ <div class="head"><h2>Certificates</h2><p>Select a certificate to see it full size.</p></div>
+ <div class="cert" id="cert"></div>
+</section>
+<dialog id="dlg" aria-labelledby="dt"><div><b id="dt"></b><button id="dx">Close</button></div><img id="di" alt=""></dialog>
+
+<section id="contact" class="band plum end">
+ <h2>Let's work together</h2>
+ <p>I'm looking for a software internship or entry-level role. Email is the best way to reach me.</p>
+ <a class="mail" href="mailto:gudiyajyothirmai@gmail.com">gudiyajyothirmai@gmail.com</a>
+ <div class="row"><button class="btn main" id="cp">Copy email</button><a class="btn" href="https://www.linkedin.com/in/gudiya-jyothirmai" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/jyothirmaiGudiya" target="_blank" rel="noopener">GitHub</a></div>
+</section>
+</main>
+<footer>Jyothirmai Gudiya, 2026</footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const L={"en": {"network_title": "COMMUNITY ASSISTANCE NETWORK", "sos_title": "Emergency SOS", "sos_subtitle": "Tap the button below to trigger an immediate alert to guardians and security", "sos_button_text": "SOS", "location_autodetect": "Location Auto-Detect Active", "location_desc": "GPS lat/long and flat details will automatically attach to your emergency signal."}, "es": {"network_title": "RED DE ASISTENCIA COMUNITARIA", "sos_title": "SOS de Emergencia", "sos_subtitle": "Toca el botón a continuación para enviar una alerta inmediata a los tutores y a la seguridad", "sos_button_text": "SOS", "location_autodetect": "Detección Automática de Ubicación Activa", "location_desc": "La latitud/longitud GPS y detalles del apartamento se adjuntarán a tu señal de emergencia."}, "hi": {"network_title": "सामुदायिक आपातकालीन सहायता नेटवर्क", "sos_title": "आपातकालीन सहायता (SOS)", "sos_subtitle": "संरक्षकों और सुरक्षा कर्मियों को तुरंत अलर्ट भेजने के लिए नीचे बटन दबाएं", "sos_button_text": "आपातकाल (SOS)", "location_autodetect": "स्थान स्वतः-पहचान सक्रिय", "location_desc": "जीपीएस लोकेशन और फ्लैट विवरण आपके आपातकालीन सिग्नल के साथ स्वतः जुड़ जाएंगे।"}, "ta": {"network_title": "சமூக அவசர உதவி நெட்வொர்க்", "sos_title": "அவசர உதவி (SOS)", "sos_subtitle": "பாதுகாவலர்கள் மற்றும் பாதுகாப்புப் படையினருக்கு உடனடியாக எச்சரிக்கை அனுப்ப கீழே உள்ள பொத்தானை அழுத்தவும்", "sos_button_text": "அவசரம் (SOS)", "location_autodetect": "இருப்பிடம் தானியங்கி கண்டறிதல் செயலில் உள்ளது", "location_desc": "GPS அட்சரேகை/தீர்க்கரேகை மற்றும் பிளாட் விவரங்கள் உங்கள் அவசர எச்சரிக்கையுடன் இணைக்கப்படும்."}, "te": {"network_title": "కమ్యూనిటీ అత్యవసర సహాయ నెట్‌వర్క్", "sos_title": "అత్యవసర సహాయం (SOS)", "sos_subtitle": "రక్షకులు మరియు సెక్యూరిటీకి తక్షణ హెచ్చరిక పంపడానికి కింద ఉన్న బటన్‌ను నొక్కండి", "sos_button_text": "అత్యవసరం (SOS)", "location_autodetect": "లొకేషన్ ఆటో-డిటెక్ట్ యాక్టివ్‌లో ఉంది", "location_desc": "GPS లొకేషన్ మరియు ఫ్లాట్ వివరాలు మీ ఎమర్జెన్సీ సిగ్నల్‌కు ఆటోమేటిక్‌గా జతచేయబడతాయి."}, "fr": {"network_title": "RÉSEAU D'ASSISTANCE COMMUNAUTAIRE", "sos_title": "SOS Urgence", "sos_subtitle": "Appuyez sur le bouton ci-dessous pour envoyer une alerte immédiate aux tuteurs et à la sécurité", "sos_button_text": "SOS", "location_autodetect": "Détection Automatique de Localisation Active", "location_desc": "Les coordonnées GPS et les détails de l'appartement seront automatiquement joints à votre signal."}};
+const names={en:'English',te:'తెలుగు',hi:'हिन्दी',ta:'தமிழ்',es:'Español',fr:'Français'};
+$('lang').innerHTML=Object.keys(names).map(k=>`<button data-k="${k}" lang="${k}">${names[k]}</button>`).join('');
+function setLang(k){
+  document.querySelectorAll('#scr [data-t]').forEach(e=>e.textContent=L[k][e.dataset.t]);
+  const s=L[k].sos_button_text;$('sos').textContent=s;$('sos').style.fontSize=(s.length>10?20:s.length>5?25:38)+'px';
+  $('scr').lang=k;document.querySelectorAll('#lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===k));
+}
+$('lang').onclick=e=>{const b=e.target.closest('button');if(b)setLang(b.dataset.k)};
+setLang('en');
+const steps=[...$('esc').children],msg=['SOS sent. The primary guardian is alerted.','No answer in 50 seconds. Volunteers are alerted.','Still no answer at 100 seconds. Security is alerted.'];
+let at=-1,timer;
+function go(n){at=n;steps.forEach((s,i)=>s.className=i<=n?'on':'');$('say').textContent=msg[n];if(n<2)timer=setTimeout(()=>go(n+1),3500)}
+$('sos').onclick=()=>{clearTimeout(timer);$('sos').classList.add('on');$('acc').disabled=false;go(0)};
+$('acc').onclick=()=>{clearTimeout(timer);steps[at].className='done';$('sos').classList.remove('on');$('acc').disabled=true;$('say').textContent=['The guardian','A volunteer','Security'][at]+' accepted the alert. Escalation stops.'};
+const C=[['infosys','Full-Stack Development Internship','Infosys Springboard, 2026'],['azure','Microsoft Azure Internship','Microsoft Elevate and AICTE, 2026'],['aiml','AI and Machine Learning Internship','AICTE and Edunet Foundation, 2026'],['oracle','Database Foundations','Oracle Academy, 2026'],['aws','Cloud Foundations','AWS Academy, 2026'],['hackerrank','GenZPulse 2026 Hackathon','HackerRank, participation']];
+$('cert').innerHTML=C.map(c=>`<button data-c="${c[0]}"><img src="img/${c[0]}.jpg" alt=""><span><b>${c[1]}</b><span>${c[2]}</span></span></button>`).join('');
+$('cert').onclick=e=>{const b=e.target.closest('button');if(!b)return;const c=C.find(x=>x[0]===b.dataset.c);$('dt').textContent=c[1];$('di').src='img/'+c[0]+'.jpg';$('di').alt=c[1]+' certificate, '+c[2];$('dlg').showModal()};
+$('dx').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+$('cp').onclick=()=>navigator.clipboard.writeText('gudiyajyothirmai@gmail.com').then(()=>$('cp').textContent='Email copied',()=>$('cp').textContent='Select the address above');
+}
+</script>
+</body>
+</html>
